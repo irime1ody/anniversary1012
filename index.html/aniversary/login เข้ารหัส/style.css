@@ -1,0 +1,1057 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: "Arial", sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #FFF5ED 0%,
+        #FDFFE4 50%,
+        #FFF5ED 100%
+    );
+
+    color: #6f5b58;
+
+    position: relative;
+}
+
+
+/* -------------------------
+   ดาวและหัวใจด้านหลัง
+------------------------- */
+
+/* หัวใจลอยกระจายด้านหลัง */
+.floating-hearts {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.float-heart {
+    position: absolute;
+    display: block;
+    color: rgba(238, 156, 178, 0.45);
+    line-height: 1;
+    animation: heartFloat 7s ease-in-out infinite;
+}
+
+.heart-a {
+    top: 13%;
+    left: 12%;
+    font-size: 38px;
+    animation-duration: 8s;
+}
+
+.heart-b {
+    top: 24%;
+    right: 13%;
+    font-size: 25px;
+    animation-duration: 6.5s;
+    animation-delay: -2s;
+}
+
+.heart-c {
+    top: 58%;
+    left: 7%;
+    font-size: 30px;
+    animation-duration: 9s;
+    animation-delay: -4s;
+}
+
+.heart-d {
+    top: 72%;
+    right: 9%;
+    font-size: 42px;
+    animation-duration: 7.5s;
+    animation-delay: -1s;
+}
+
+.heart-e {
+    top: 86%;
+    left: 38%;
+    font-size: 22px;
+    animation-duration: 6s;
+    animation-delay: -3s;
+}
+
+.heart-f {
+    top: 43%;
+    right: 30%;
+    font-size: 18px;
+    animation-duration: 10s;
+    animation-delay: -5s;
+}
+
+@keyframes heartFloat {
+    0%, 100% {
+        transform: translate(0, 0) rotate(-8deg);
+    }
+
+    50% {
+        transform: translate(12px, -22px) rotate(10deg);
+    }
+}
+
+/* จุดแสงนุ่ม ๆ ด้านหลัง */
+/* หัวใจลอยกระจายด้านหลัง */
+.floating-hearts {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.float-heart {
+    position: absolute;
+    display: block;
+    color: rgba(238, 156, 178, 0.45);
+    line-height: 1;
+    animation: heartFloat 7s ease-in-out infinite;
+}
+
+.heart-a {
+    top: 13%;
+    left: 12%;
+    font-size: 38px;
+    animation-duration: 8s;
+}
+
+.heart-b {
+    top: 24%;
+    right: 13%;
+    font-size: 25px;
+    animation-duration: 6.5s;
+    animation-delay: -2s;
+}
+
+.heart-c {
+    top: 58%;
+    left: 7%;
+    font-size: 30px;
+    animation-duration: 9s;
+    animation-delay: -4s;
+}
+
+.heart-d {
+    top: 72%;
+    right: 9%;
+    font-size: 42px;
+    animation-duration: 7.5s;
+    animation-delay: -1s;
+}
+
+.heart-e {
+    top: 86%;
+    left: 38%;
+    font-size: 22px;
+    animation-duration: 6s;
+    animation-delay: -3s;
+}
+
+.heart-f {
+    top: 43%;
+    right: 30%;
+    font-size: 18px;
+    animation-duration: 10s;
+    animation-delay: -5s;
+}
+
+@keyframes heartFloat {
+    0%, 100% {
+        transform: translate(0, 0) rotate(-8deg);
+    }
+
+    50% {
+        transform: translate(12px, -22px) rotate(10deg);
+    }
+}
+
+@keyframes heartsDrift {
+    0%, 100% {
+        transform: translate3d(0, 0, 0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translate3d(8px, -18px, 0) rotate(5deg);
+    }
+}
+
+@keyframes softGlow {
+    from {
+        opacity: 0.55;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* -------------------------
+   เส้นโค้งด้านหลัง
+------------------------- */
+
+/* หัวใจลอยกระจายด้านหลัง */
+body::before {
+    content: "♡";
+
+    position: fixed;
+    top: 18%;
+    left: 12%;
+
+    color: rgba(238, 156, 178, 0.42);
+    font-size: 42px;
+
+    text-shadow:
+        20vw 12vh 0 rgba(238, 156, 178, 0.28),
+        68vw 5vh 0 rgba(238, 156, 178, 0.38),
+        82vw 30vh 0 rgba(238, 156, 178, 0.25),
+        14vw 55vh 0 rgba(238, 156, 178, 0.32),
+        57vw 72vh 0 rgba(238, 156, 178, 0.3),
+        90vw 82vh 0 rgba(238, 156, 178, 0.4),
+        35vw 88vh 0 rgba(238, 156, 178, 0.22);
+
+    pointer-events: none;
+    z-index: 0;
+
+    animation: heartsDrift 9s ease-in-out infinite;
+}
+
+/* จุดแสงนุ่ม ๆ ด้านหลัง */
+body::after {
+    content: "";
+
+    position: fixed;
+    inset: 0;
+
+    background:
+        radial-gradient(circle at 18% 28%, rgba(255, 255, 255, 0.65) 0 3px, transparent 4px),
+        radial-gradient(circle at 76% 18%, rgba(255, 255, 255, 0.55) 0 2px, transparent 3px),
+        radial-gradient(circle at 88% 64%, rgba(255, 255, 255, 0.6) 0 3px, transparent 4px),
+        radial-gradient(circle at 32% 78%, rgba(255, 255, 255, 0.5) 0 2px, transparent 3px);
+
+    pointer-events: none;
+    z-index: 0;
+
+    animation: softGlow 7s ease-in-out infinite alternate;
+}
+
+@keyframes heartsDrift {
+    0%, 100% {
+        transform: translate3d(0, 0, 0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translate3d(8px, -18px, 0) rotate(5deg);
+    }
+}
+
+@keyframes softGlow {
+    from {
+        opacity: 0.55;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* -------------------------
+   กล่องหลัก
+------------------------- */
+
+.game-box {
+    width: 390px;
+
+    padding: 45px 40px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.72);
+
+    border: 1px dashed rgba(238, 156, 178, 0.55);
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 15px 40px rgba(180, 130, 120, 0.12);
+
+    backdrop-filter: blur(10px);
+
+    position: relative;
+
+    z-index: 2;
+
+    animation: boxFloat 4s ease-in-out infinite;
+}
+
+
+/* -------------------------
+   ลูกเล่นกรอบ
+------------------------- */
+
+.game-box::before {
+    content: "♡        ✦                 ♡";
+
+    position: absolute;
+
+    top: 10px;
+    left: 15px;
+    right: 15px;
+
+    color: rgba(238, 156, 178, 0.65);
+
+    font-size: 20px;
+
+    letter-spacing: 12px;
+
+    pointer-events: none;
+}
+
+
+.game-box::after {
+    content: "✦                         ♡";
+
+    position: absolute;
+
+    bottom: 12px;
+    left: 20px;
+    right: 20px;
+
+    color: rgba(238, 156, 178, 0.55);
+
+    font-size: 18px;
+
+    pointer-events: none;
+}
+
+
+/* -------------------------
+   รูปของเรา
+------------------------- */
+
+.photo-area {
+    position: relative;
+
+    width: 130px;
+    height: 130px;
+
+    margin: 0 auto 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.photo-area img {
+    width: 115px;
+    height: 115px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border: 5px solid white;
+
+    box-shadow:
+        0 5px 18px rgba(210, 140, 155, 0.25);
+}
+
+
+/* หัวใจรอบรูป */
+
+.photo-heart {
+    position: absolute;
+
+    color: #e99aaa;
+
+    font-size: 25px;
+
+    pointer-events: none;
+}
+
+
+.heart-1 {
+    top: 0;
+    right: 2px;
+}
+
+
+.heart-2 {
+    bottom: 3px;
+    right: -2px;
+
+    font-size: 20px;
+}
+
+
+.heart-3 {
+    bottom: 4px;
+    left: 0;
+
+    font-size: 19px;
+}
+
+
+/* -------------------------
+   หัวใจ
+------------------------- */
+
+.heart {
+    font-size: 70px;
+
+    color: #e99aaa;
+
+    filter:
+        drop-shadow(0 5px 10px rgba(220, 130, 150, 0.2));
+
+    animation: heartbeat 2s infinite;
+}
+
+
+/* -------------------------
+   ตัวหนังสือ
+------------------------- */
+
+h1 {
+    color: #c9788d;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 10px;
+}
+
+
+p {
+    color: #806d68;
+
+    font-size: 16px;
+}
+
+
+/* -------------------------
+   ช่องใส่รหัส
+------------------------- */
+
+input {
+    width: 90%;
+
+    padding: 14px;
+
+    margin: 18px 0;
+
+    background: rgba(255, 255, 255, 0.8);
+
+    border: 1px solid #e8b4bd;
+
+    border-radius: 15px;
+
+    outline: none;
+
+    color: #6f5b58;
+
+    text-align: center;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+
+input:focus {
+    border-color: #d98fa1;
+
+    box-shadow:
+        0 0 15px rgba(220, 140, 160, 0.2);
+}
+
+
+/* -------------------------
+   ปุ่ม
+------------------------- */
+
+button {
+    padding: 13px 32px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background: #e5a0ae;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 15px rgba(210, 140, 155, 0.25);
+
+    transition: 0.3s;
+}
+
+
+button:hover {
+    transform: translateY(-3px);
+
+    background: #d98fa1;
+
+    box-shadow:
+        0 8px 20px rgba(210, 140, 155, 0.35);
+}
+
+
+/* -------------------------
+   ข้อความ Error
+------------------------- */
+
+#error {
+    color: #d98296;
+
+    font-weight: bold;
+}
+
+
+/* -------------------------
+   Animation ดาว
+------------------------- */
+
+@keyframes floating {
+
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-25px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+
+/* -------------------------
+   Animation วงกลม
+------------------------- */
+
+@keyframes rotate {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* -------------------------
+   Animation กล่อง
+------------------------- */
+
+@keyframes boxFloat {
+
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+
+/* -------------------------
+   Animation หัวใจ
+------------------------- */
+
+@keyframes heartbeat {
+
+    0% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.12);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.08);
+    }
+
+    60% {
+        transform: scale(1);
+    }
+}
+/* -------------------------
+   หน้า Question
+------------------------- */
+
+.question-box {
+    width: 430px;
+}
+
+
+.level-title {
+    color: #d98fa1;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+}
+
+
+.question-text {
+    color: #806d68;
+
+    line-height: 1.8;
+
+    margin: 20px 0;
+}
+
+
+textarea {
+    width: 90%;
+
+    min-height: 120px;
+
+    padding: 15px;
+
+    resize: none;
+
+    background: rgba(255, 255, 255, 0.8);
+
+    border: 1px solid #e8b4bd;
+
+    border-radius: 15px;
+
+    outline: none;
+
+    color: #6f5b58;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+
+textarea:focus {
+    border-color: #d98fa1;
+
+    box-shadow:
+        0 0 15px rgba(220, 140, 160, 0.2);
+}
+
+
+#question-error {
+    color: #d98296;
+
+    font-weight: bold;
+}
+/* =========================
+   OUR STORY
+========================= */
+
+.story-container {
+    width: 100%;
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    padding: 70px 20px 100px;
+}
+
+
+/* หัวเว็บ */
+
+.story-header {
+    min-height: 85vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+
+.story-heart {
+    font-size: 65px;
+
+    color: #e99aaa;
+
+    animation: heartbeat 2s infinite;
+}
+
+
+.story-small {
+    margin: 10px 0 0;
+
+    color: #d98fa1;
+
+    font-size: 14px;
+
+    letter-spacing: 5px;
+}
+
+
+.story-header h1 {
+    margin: 0;
+
+    font-size: 48px;
+
+    letter-spacing: 5px;
+
+    color: #c9788d;
+}
+
+
+.scroll-hint {
+    margin-top: 50px;
+
+    color: #b99b96;
+
+    font-size: 13px;
+
+    animation: scrollHint 2s ease-in-out infinite;
+}
+
+
+/* การ์ดความทรงจำ */
+
+.memory-card {
+    position: relative;
+
+    margin-bottom: 80px;
+
+    padding: 35px 30px;
+
+    background: rgba(255, 255, 255, 0.78);
+
+    border: 1px dashed rgba(238, 156, 178, 0.55);
+
+    border-radius: 30px;
+
+    box-shadow:
+        0 15px 40px rgba(180, 130, 120, 0.10);
+
+    backdrop-filter: blur(10px);
+
+    text-align: center;
+}
+
+
+.month {
+    color: #d98fa1;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 8px;
+}
+
+
+.memory-card h2 {
+    margin-top: 5px;
+
+    color: #c9788d;
+
+    font-size: 23px;
+}
+
+
+.memory-photo {
+    width: 100%;
+
+    margin: 25px auto 15px;
+
+    overflow: hidden;
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 8px 25px rgba(180, 130, 120, 0.15);
+}
+
+
+.memory-photo img {
+    display: block;
+
+    width: 100%;
+
+    max-height: 500px;
+
+    object-fit: cover;
+
+    transition: 0.5s;
+}
+
+
+.memory-photo:hover img {
+    transform: scale(1.03);
+}
+
+
+.memory-date {
+    color: #b99b96;
+
+    font-size: 13px;
+}
+
+
+.memory-text {
+    color: #806d68;
+
+    line-height: 1.9;
+
+    font-size: 15px;
+
+    margin: 20px auto 5px;
+
+    max-width: 500px;
+}
+
+
+/* =========================
+   VIDEO
+========================= */
+
+.video-wrapper {
+    width: 100%;
+
+    margin: 25px auto;
+
+    overflow: hidden;
+
+    border-radius: 22px;
+
+    background: #f5e8e4;
+
+    box-shadow:
+        0 8px 25px rgba(180, 130, 120, 0.15);
+}
+
+
+.video-wrapper video {
+    display: block;
+
+    width: 100%;
+
+    max-height: 500px;
+}
+
+
+/* =========================
+   MUSIC
+========================= */
+
+.music-button {
+    position: fixed;
+
+    top: 20px;
+    right: 20px;
+
+    z-index: 100;
+
+    padding: 10px 17px;
+
+    border: 1px solid rgba(238, 156, 178, 0.4);
+
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.85);
+
+    color: #c9788d;
+
+    font-size: 13px;
+
+    box-shadow:
+        0 5px 15px rgba(180, 130, 120, 0.12);
+}
+
+
+.music-button:hover {
+    transform: none;
+
+    background: rgba(255, 255, 255, 0.95);
+}
+
+
+/* =========================
+   END
+========================= */
+
+.story-end {
+    min-height: 70vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+}
+
+
+.end-heart {
+    color: #e99aaa;
+
+    font-size: 60px;
+
+    animation: heartbeat 2s infinite;
+}
+
+
+.story-end h2 {
+    color: #c9788d;
+
+    font-size: 30px;
+
+    letter-spacing: 3px;
+
+    line-height: 1.5;
+}
+
+
+.story-end p {
+    color: #806d68;
+
+    line-height: 2;
+}
+
+
+.end-decoration {
+    margin-top: 30px;
+
+    color: #e99aaa;
+
+    font-size: 22px;
+}
+
+
+/* =========================
+   Animation
+========================= */
+
+@keyframes scrollHint {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+/* มือถือ */
+
+@media (max-width: 600px) {
+
+    .story-container {
+        padding: 50px 15px 80px;
+    }
+
+    .story-header h1 {
+        font-size: 38px;
+    }
+
+    .memory-card {
+        padding: 25px 18px;
+    }
+
+    .music-button {
+        top: 12px;
+        right: 12px;
+    }
+}
+/* หน้าจอโหลดตอนเปลี่ยนหน้า */
+.page-transition {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    background: #fff5ed;
+    color: #c9788d;
+    font-size: 18px;
+
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.6s ease;
+}
+
+.page-transition.show {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.page-transition .loading-heart {
+    font-size: 48px;
+    animation: loading-heart 0.8s ease-in-out infinite;
+}
+
+@keyframes loading-heart {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}

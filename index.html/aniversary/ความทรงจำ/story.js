@@ -1,0 +1,1 @@
+<script src="story.js"></script>
